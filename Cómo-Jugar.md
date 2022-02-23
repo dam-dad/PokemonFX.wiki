@@ -19,7 +19,7 @@ Presionando la tecla "Z" podemos interaccionar con el rival y empezar un combate
 
 Puedes cambiar de Pokemon seleccionando de la lista.
 
-![image](https://user-images.githubusercontent.com/67567838/155420479-43d1255d-5258-4a43-b7c1-40ff21578ab5.png)
+![7](https://user-images.githubusercontent.com/67567838/155420479-43d1255d-5258-4a43-b7c1-40ff21578ab5.png)
 
 
 
